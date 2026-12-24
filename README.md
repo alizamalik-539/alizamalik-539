@@ -43,7 +43,7 @@ My focus is identifying vulnerabilities, strengthening systems, and turning secu
 
 <div align="center">
 
-<img src="assets/system-map.gif" alt="Professional animated System Architecture map" width="100%" />
+<img src="assets/system-map-v2.gif" alt="Animated Aliza Malik System Architecture map" width="100%" />
 
 </div>
 
