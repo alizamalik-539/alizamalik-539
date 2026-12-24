@@ -18,19 +18,6 @@ My focus is identifying vulnerabilities, strengthening systems, and turning secu
 
 </div>
 
-## Cybersecurity Portfolio
-
-| Project | Engineering Focus | Technology |
-|---|---|---|
-| [PromptSentinel](https://github.com/alizamalik-539/PromptSentinel) | LLM honeypot: prompt attack logging, local detection, risk classification, and live monitoring | Python, Flask, SQLite |
-| [DeepTrace-AI](https://github.com/alizamalik-539/DeepTrace-AI) | Image, video, and audio deepfake detection using modular model containers and ensemble fusion | Python, FastAPI, Docker, React |
-| [SecuSphere](https://github.com/alizamalik-539/SecuSphere) | Authorized web vulnerability scanner with passive/active labs, reporting, and local AI enrichment | Python, FastAPI, Docker, Ollama |
-| [SecureLens-AI](https://github.com/alizamalik-539/SecureLens-AI) | AI-assisted code security auditing, deterministic finding validation, CI gates, and SARIF reporting | Python, Ollama, LangGraph, Docker |
-| [CyberSentinel-AI](https://github.com/alizamalik-539/CyberSentinel-AI) | Multimodal phishing detection, URL/DGA analysis, browser protection, and forensic reporting | Python, Flask, SQLAlchemy, Vision AI |
-| [ThreatVision-AI](https://github.com/alizamalik-539/ThreatVision-AI) | Real-time network-flow detection, MITRE ATT&CK attribution, grounded AI triage, and SOC reporting | Python, scikit-learn, Flask, Socket.IO |
-| [CyberMimic-AI](https://github.com/alizamalik-539/CyberMimic-AI) | Cybersecurity automation and adversary emulation project | Python, Security tooling |
-| [Secure Azure Storage](https://github.com/alizamalik-539/secure-azure-storage-infrastructure) | Secure Azure infrastructure using Bicep, RBAC, policy, and Log Analytics | Azure, Bicep |
-
 ## 🔷 Engineering Identity
 
 <div align="center">
