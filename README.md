@@ -83,7 +83,7 @@ My focus is identifying vulnerabilities, strengthening systems, and turning secu
 
 <div align="center">
 
-<img src="assets/role-alignment.svg" alt="Aliza Malik Role Alignment" width="100%" />
+<img src="assets/role-alignment.gif" alt="Animated Aliza Malik Role Alignment" width="100%" />
 
 </div>
 
