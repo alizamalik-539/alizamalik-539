@@ -31,16 +31,13 @@ My focus is identifying vulnerabilities, strengthening systems, and turning secu
 | [CyberMimic-AI](https://github.com/alizamalik-539/CyberMimic-AI) | Cybersecurity automation and adversary emulation project | Python, Security tooling |
 | [Secure Azure Storage](https://github.com/alizamalik-539/secure-azure-storage-infrastructure) | Secure Azure infrastructure using Bicep, RBAC, policy, and Log Analytics | Azure, Bicep |
 
-## Engineering Identity
+## 🔷 Engineering Identity
 
-| Area | Focus |
-|---|---|
-| Application Security | HTTP analysis, REST/gRPC validation, vulnerability identification, secure coding review |
-| Web Security | OWASP, SQL injection, XSS, security headers, TLS, authorization, controlled lab testing |
-| AI Security | Prompt injection detection, LLM red-team data, hallucination-resistant grounding, model evaluation |
-| Network Security | TCP/IP, DNS, DHCP, VPN, VLANs, firewalls, Suricata, Scapy, Wireshark |
-| Threat Detection | Flow-based ML, DGA detection, phishing analysis, forensic investigation, MITRE ATT&CK |
-| DevOps / Cloud | Docker, Docker Compose, Linux, CI/CD, AWS, Azure networking and infrastructure |
+<div align="center">
+
+<img src="assets/engineering-identity.svg" alt="Engineering Identity — Security Engineering, AI Systems, Application Security, Network and Threat Defense, Automation and DevOps" width="100%" />
+
+</div>
 
 ## Tech Stack
 

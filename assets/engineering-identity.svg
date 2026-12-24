@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering Identity</title>
+  <desc id="desc">Security Engineering, AI Systems, Application Security, Network and Threat Defense, and DevOps.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081325"/>
+      <stop offset="1" stop-color="#050a18"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#091a32"/>
+      <stop offset="1" stop-color="#071025"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#29425f" stroke-opacity=".14" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1100" height="620" rx="24" fill="url(#bg)"/>
+  <rect width="1100" height="620" rx="24" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f7f8ff">
+    <rect x="36" y="36" width="498" height="235" rx="18" fill="url(#card)" stroke="#253854"/>
+    <text x="68" y="82" font-size="25" font-weight="700">🔒 Security Engineering</text>
+    <g fill="#dfe7f8" font-size="16">
+      <text x="68" y="122">• Application and web security engineering</text>
+      <text x="68" y="155">• VAPT, vulnerability research, and risk visibility</text>
+      <text x="68" y="188">• MITRE ATT&amp;CK mapping and threat modeling</text>
+      <text x="68" y="221">• Security reporting and remediation guidance</text>
+      <text x="68" y="254">• IDS/IPS and endpoint security operations</text>
+    </g>
+
+    <rect x="566" y="36" width="498" height="235" rx="18" fill="url(#card)" stroke="#253854"/>
+    <text x="598" y="82" font-size="25" font-weight="700">🤖 AI Systems</text>
+    <g fill="#dfe7f8" font-size="16">
+      <text x="598" y="122">• Prompt attack and LLM security detection</text>
+      <text x="598" y="155">• AI-assisted security analysis and triage</text>
+      <text x="598" y="188">• AI risk scoring and anomaly detection</text>
+      <text x="598" y="221">• Dataset validation and model evaluation</text>
+      <text x="598" y="254">• Grounded, evidence-based AI workflows</text>
+    </g>
+
+    <rect x="36" y="305" width="498" height="279" rx="18" fill="url(#card)" stroke="#253854"/>
+    <text x="68" y="351" font-size="25" font-weight="700">🌐 Application Security</text>
+    <g fill="#dfe7f8" font-size="16">
+      <text x="68" y="391">• HTTP, REST, and gRPC security validation</text>
+      <text x="68" y="424">• OWASP, SQL injection, and XSS testing</text>
+      <text x="68" y="457">• Secure headers, authentication, and authorization</text>
+      <text x="68" y="490">• Authorized lab testing and risk scoring</text>
+      <text x="68" y="523">• Deterministic findings and remediation reports</text>
+    </g>
+
+    <rect x="566" y="305" width="498" height="279" rx="18" fill="url(#card)" stroke="#253854"/>
+    <text x="598" y="351" font-size="25" font-weight="700">🛡 Network &amp; Threat Defense</text>
+    <g fill="#dfe7f8" font-size="16">
+      <text x="598" y="391">• Nmap, Wireshark, Suricata, and Scapy</text>
+      <text x="598" y="424">• Network flow and traffic analysis</text>
+      <text x="598" y="457">• Threat detection and phishing investigation</text>
+      <text x="598" y="490">• Linux, Windows, Docker, and system hardening</text>
+      <text x="598" y="523">• AWS/Azure security and infrastructure basics</text>
+    </g>
+  </g>
+</svg>
