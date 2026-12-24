@@ -14,7 +14,7 @@ My focus is identifying vulnerabilities, strengthening systems, and turning secu
 
 <div align="center">
 
-<img src="assets/positioning.svg" alt="Application Security × Network Defense × Threat Detection × AI Security" width="100%" />
+<img src="assets/positioning.svg" alt="Application Security × Cyber Defense × AI Security" width="100%" />
 
 </div>
 

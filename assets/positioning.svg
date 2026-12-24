@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="260" viewBox="0 0 1100 260" role="img" aria-labelledby="title desc">
   <title id="title">Aliza Malik's cybersecurity positioning</title>
-  <desc id="desc">Practical cybersecurity engineering across application security, network defense, threat detection, and AI security.</desc>
+  <desc id="desc">Application security, cyber defense, threat detection, and AI security.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0.9" y2="1">
       <stop offset="0" stop-color="#03151b"/>
@@ -20,11 +20,11 @@
   <rect width="1100" height="260" rx="28" fill="url(#grid)"/>
   <g fill="#1dc7a4" opacity=".28" font-family="monospace" font-size="13">
     <text x="36" y="40">010101 secure systems threat detection</text>
-    <text x="760" y="226">appsec · network defense · ai</text>
+    <text x="760" y="226">appsec · cyber defense · ai</text>
     <text x="44" y="224">analyze · validate · protect</text>
   </g>
   <rect x="126" y="72" width="848" height="116" rx="24" fill="#030817" stroke="#124b37" stroke-width="1.2"/>
   <rect x="126" y="72" width="848" height="116" rx="24" fill="none" stroke="url(#edge)" stroke-opacity=".32"/>
-  <text x="550" y="129" fill="#f5f7ff" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" text-anchor="middle">Application Security × Network Defense</text>
+  <text x="550" y="129" fill="#f5f7ff" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" text-anchor="middle">Application Security × Cyber Defense</text>
   <text x="550" y="158" fill="#33d9ed" font-family="monospace" font-size="16" text-anchor="middle">threat detection  •  AI security  •  practical engineering</text>
 </svg>
