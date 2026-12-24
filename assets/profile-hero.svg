@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="320" viewBox="0 0 1100 320" role="img" aria-labelledby="title desc">
+  <title id="title">Aliza Malik — Cybersecurity Engineer</title>
+  <desc id="desc">Application Security Engineer focused on cybersecurity, network defense, AI security, and threat detection.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050b1d"/>
+      <stop offset="1" stop-color="#0a1530"/>
+    </linearGradient>
+    <linearGradient id="footer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#16c6dc" stop-opacity=".32"/>
+      <stop offset=".52" stop-color="#7055e8" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#19c7a4" stop-opacity=".28"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#24436a" stroke-opacity=".18" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1100" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1100" height="320" rx="24" fill="url(#grid)"/>
+  <path d="M50 264 C210 185 285 164 420 182 S670 292 790 226 962 120 1050 144" fill="none" stroke="#765bfa" stroke-width="2" stroke-dasharray="7 11" opacity=".72"/>
+  <path d="M55 286 C200 214 300 205 420 221 S675 288 790 260 960 177 1054 190" fill="none" stroke="#10c7b4" stroke-width="2" stroke-dasharray="6 12" opacity=".6"/>
+  <rect x="60" y="46" width="310" height="198" rx="20" fill="#030817" stroke="#35445d"/>
+  <circle cx="87" cy="72" r="6" fill="#ff5b61"/>
+  <circle cx="109" cy="72" r="6" fill="#ffb11b"/>
+  <circle cx="131" cy="72" r="6" fill="#12c994"/>
+  <text x="88" y="112" fill="#27e0f0" font-family="monospace" font-size="16">$ whoami</text>
+  <text x="88" y="144" fill="#f2f5ff" font-family="monospace" font-size="16">Aliza Malik</text>
+  <text x="88" y="178" fill="#27e0f0" font-family="monospace" font-size="16">$ focus</text>
+  <text x="88" y="210" fill="#b9adff" font-family="monospace" font-size="15">secure · detect · defend</text>
+  <rect x="88" y="220" width="10" height="19" fill="#14d39a"/>
+  <text x="420" y="112" fill="#f7f8ff" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="800">Aliza Malik</text>
+  <text x="422" y="151" fill="#35d9ed" font-family="monospace" font-size="18">Application Security Engineer · Cybersecurity</text>
+  <text x="422" y="187" fill="#e4eafa" font-family="Arial, Helvetica, sans-serif" font-size="16">Building practical security tools for safer applications, networks,</text>
+  <text x="422" y="212" fill="#e4eafa" font-family="Arial, Helvetica, sans-serif" font-size="16">AI systems, and digital infrastructure.</text>
+  <circle cx="560" cy="250" r="5" fill="#21d6e8" filter="url(#glow)"/>
+  <text x="577" y="255" fill="#e5ecff" font-family="monospace" font-size="12">AppSec</text>
+  <circle cx="688" cy="250" r="5" fill="#9272ff" filter="url(#glow)"/>
+  <text x="705" y="255" fill="#e5ecff" font-family="monospace" font-size="12">Network Defense</text>
+  <circle cx="870" cy="250" r="5" fill="#16c7a3" filter="url(#glow)"/>
+  <text x="887" y="255" fill="#e5ecff" font-family="monospace" font-size="12">AI Security</text>
+  <circle cx="1012" cy="250" r="5" fill="#ffad21" filter="url(#glow)"/>
+  <text x="1029" y="255" fill="#e5ecff" font-family="monospace" font-size="12">SOC</text>
+  <rect x="0" y="286" width="1100" height="34" rx="0" fill="url(#footer)"/>
+  <text x="550" y="313" fill="#30d7eb" font-family="monospace" font-size="20" font-weight="700" text-anchor="middle">Application Security  |  Network Defense  |  AI Security</text>
+</svg>

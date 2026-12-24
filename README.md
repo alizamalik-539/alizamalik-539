@@ -1,19 +1,8 @@
 <div align="center">
 
-# Aliza Malik
+<img src="assets/profile-hero.svg" alt="Aliza Malik — Application Security Engineer, Cybersecurity, Network and Systems Security" width="100%" />
 
-**Application Security Engineer** · Cybersecurity · Network & Systems Security
-
-Building practical security systems across application security, threat detection,
-network defense, AI security, deepfake detection, and security automation.
-
-[Portfolio](https://aliza-malik-soc.vercel.app) · [LinkedIn](https://linkedin.com/in/aliza-malik-cybersecurity) · [GitHub](https://github.com/alizamalik-539) · [Email](mailto:alizaghafoor10@gmail.com)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=000000)
+**[Portfolio](https://aliza-malik-soc.vercel.app) · [LinkedIn](https://linkedin.com/in/aliza-malik-cybersecurity) · [GitHub](https://github.com/alizamalik-539) · [Email](mailto:alizaghafoor10@gmail.com)**
 
 </div>
 
