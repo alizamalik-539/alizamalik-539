@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
+  <title id="title">Live Engineering Signal</title>
+  <desc id="desc">Repository and technology signal across application security, AI security, network defense, and cloud engineering.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081326"/>
+      <stop offset="1" stop-color="#050a18"/>
+    </linearGradient>
+  </defs>
+  <rect width="1100" height="430" rx="24" fill="url(#bg)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="32" y="36" width="1036" height="358" rx="22" fill="#09182c" fill-opacity="0.92" stroke="#263b58"/>
+    <text x="68" y="82" fill="#f7f8ff" font-size="30" font-weight="900">Repository &amp; Technology Signal</text>
+    <text x="68" y="106" fill="#9fb3cb" font-size="13">@alizamalik-539 · public repositories · security-focused engineering</text>
+
+    <text x="68" y="154" fill="#eef3fb" font-size="16" font-weight="800">Technology coverage</text>
+
+    <g>
+      <rect x="68" y="178" width="760" height="18" rx="9" fill="#263b58"/>
+      <rect x="68" y="178" width="520" height="18" rx="9" fill="#0878ae"/>
+      <rect x="588" y="178" width="130" height="18" fill="#745cf1"/>
+      <rect x="718" y="178" width="110" height="18" rx="9" fill="#35bdb1"/>
+      <text x="68" y="216" fill="#eef3fb" font-size="13">Python</text>
+      <text x="240" y="216" fill="#eef3fb" font-size="13">AI / Web</text>
+      <text x="380" y="216" fill="#eef3fb" font-size="13">Security</text>
+      <text x="520" y="216" fill="#eef3fb" font-size="13">Docker / Cloud</text>
+
+      <text x="68" y="258" fill="#eef3fb" font-size="14" font-weight="700">Project areas</text>
+      <rect x="68" y="278" width="158" height="42" rx="8" fill="#092d43" stroke="#0878ae"/>
+      <text x="147" y="304" fill="#dfe7f8" font-size="12" font-weight="800" text-anchor="middle">App Security</text>
+
+      <rect x="236" y="278" width="158" height="42" rx="8" fill="#24184a" stroke="#745cf1"/>
+      <text x="315" y="304" fill="#dfe7f8" font-size="12" font-weight="800" text-anchor="middle">AI Security</text>
+
+      <rect x="404" y="278" width="158" height="42" rx="8" fill="#45172f" stroke="#d94e83"/>
+      <text x="483" y="304" fill="#dfe7f8" font-size="12" font-weight="800" text-anchor="middle">Threat Defense</text>
+
+      <rect x="572" y="278" width="158" height="42" rx="8" fill="#153a3c" stroke="#35bdb1"/>
+      <text x="651" y="304" fill="#dfe7f8" font-size="12" font-weight="800" text-anchor="middle">DevOps / Cloud</text>
+
+      <rect x="740" y="278" width="158" height="42" rx="8" fill="#3b2d18" stroke="#e09130"/>
+      <text x="819" y="304" fill="#dfe7f8" font-size="12" font-weight="800" text-anchor="middle">Web Security</text>
+    </g>
+
+    <g>
+      <rect x="856" y="148" width="180" height="172" rx="16" fill="#07142a" stroke="#1d70a1"/>
+      <circle cx="946" cy="188" r="8" fill="#35bdb1"/>
+      <text x="946" y="216" fill="#f7f8ff" font-size="38" font-weight="900" text-anchor="middle">11+</text>
+      <text x="946" y="244" fill="#9fb3cb" font-size="12" text-anchor="middle">Public repositories</text>
+      <text x="946" y="278" fill="#35bdb1" font-size="12" font-weight="800" text-anchor="middle">Security focused</text>
+    </g>
+  </g>
+</svg>

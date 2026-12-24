@@ -71,6 +71,22 @@ My focus is identifying vulnerabilities, strengthening systems, and turning secu
 
 </div>
 
+## 📡 Live Engineering Signal
+
+<div align="center">
+
+<img src="assets/live-engineering-signal.svg" alt="Live Engineering Signal for Aliza Malik" width="100%" />
+
+</div>
+
+## 🎯 Role Alignment
+
+<div align="center">
+
+<img src="assets/role-alignment.svg" alt="Aliza Malik Role Alignment" width="100%" />
+
+</div>
+
 ## Certifications
 
 - Google Cybersecurity Professional Certificate
