@@ -4,16 +4,19 @@
 
 </div>
 
-## `> whoami`
+---
 
-Cybersecurity professional working across application security, network defense,
-security operations, vulnerability assessment, and security-focused AI systems.
+## ⚡ Positioning
 
-- HTTP, REST, gRPC, and exposed-service security validation
-- Suricata IDS/IPS, packet analysis, and network traffic investigation
-- Vulnerability assessment, risk scoring, and remediation guidance
-- Python security automation and Docker-based lab environments
-- Linux, Windows Server, and macOS systems administration
+> I build practical security tools across application security, network defense, threat detection, and AI security.
+
+My focus is identifying vulnerabilities, strengthening systems, and turning security signals into clear, actionable insight through hands-on engineering.
+
+<div align="center">
+
+<img src="assets/positioning.svg" alt="Application Security × Network Defense × Threat Detection × AI Security" width="100%" />
+
+</div>
 
 ## Cybersecurity Portfolio
 
