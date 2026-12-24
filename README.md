@@ -55,6 +55,14 @@ My focus is identifying vulnerabilities, strengthening systems, and turning secu
 
 </div>
 
+## 🚀 Proof of Work Matrix
+
+<div align="center">
+
+<img src="assets/proof-of-work.svg" alt="Aliza Malik Proof of Work Matrix — Security Engineering, AI Systems, Network Defense, and Application Security" width="100%" />
+
+</div>
+
 ## Certifications
 
 - Google Cybersecurity Professional Certificate
