@@ -8,7 +8,7 @@
 
 ## ⚡ Positioning
 
-> I build practical security tools across application security, network defense, threat detection, and AI security.
+> I build practical security tools across application security, cyber defense, and AI security.
 
 My focus is identifying vulnerabilities, strengthening systems, and turning security signals into clear, actionable insight through hands-on engineering.
 

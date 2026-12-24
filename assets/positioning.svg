@@ -25,6 +25,6 @@
   </g>
   <rect x="126" y="72" width="848" height="116" rx="24" fill="#030817" stroke="#124b37" stroke-width="1.2"/>
   <rect x="126" y="72" width="848" height="116" rx="24" fill="none" stroke="url(#edge)" stroke-opacity=".32"/>
-  <text x="550" y="129" fill="#f5f7ff" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" text-anchor="middle">Application Security × Cyber Defense</text>
-  <text x="550" y="158" fill="#33d9ed" font-family="monospace" font-size="16" text-anchor="middle">threat detection  •  AI security  •  practical engineering</text>
+  <text x="550" y="129" fill="#f5f7ff" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="800" text-anchor="middle">Application Security × Cyber Defense × AI Security</text>
+  <text x="550" y="158" fill="#33d9ed" font-family="monospace" font-size="16" text-anchor="middle">threat detection  •  practical engineering  •  secure systems</text>
 </svg>
