@@ -1,13 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500" role="img" aria-labelledby="title desc">
   <title id="title">Proof of Work Matrix</title>
-  <desc id="desc">A matrix connecting cybersecurity domains with practical stacks and proof signals from Aliza Malik's projects.</desc>
+  <desc id="desc">A properly aligned matrix of engineering domains, technology stacks, and proof signals.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#081326"/>
       <stop offset="1" stop-color="#050a18"/>
     </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#294563" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
   </defs>
+
   <rect width="1100" height="500" rx="24" fill="url(#bg)"/>
+  <rect width="1100" height="500" rx="24" fill="url(#grid)"/>
 
   <text x="56" y="78" fill="#f7f8ff" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="800">PROOF OF WORK MATRIX</text>
   <line x1="56" y1="96" x2="1044" y2="96" stroke="#40546e" stroke-width="1"/>
@@ -15,8 +20,8 @@
   <g font-family="Arial, Helvetica, sans-serif">
     <rect x="56" y="118" width="988" height="52" rx="10" fill="#111f35"/>
     <text x="82" y="150" fill="#cbd5e5" font-size="15" font-weight="800">Engineering Direction</text>
-    <text x="422" y="150" fill="#cbd5e5" font-size="15" font-weight="800">Technology Stack</text>
-    <text x="792" y="150" fill="#cbd5e5" font-size="15" font-weight="800">Proof Signal</text>
+    <text x="410" y="150" fill="#cbd5e5" font-size="15" font-weight="800">Technology Stack</text>
+    <text x="752" y="150" fill="#cbd5e5" font-size="15" font-weight="800">Proof Signal</text>
 
     <g fill="#09182c" stroke="#263b58">
       <rect x="56" y="178" width="988" height="66" rx="8"/>
@@ -25,27 +30,36 @@
       <rect x="56" y="400" width="988" height="66" rx="8"/>
     </g>
 
-    <g fill="#eef3fb" font-size="15">
-      <text x="82" y="218" font-weight="800">Application Security</text>
-      <text x="422" y="218">Python · FastAPI · OWASP · Docker · SQL</text>
-      <text x="792" y="218">Authorized scanner, risk scoring, reports</text>
-
-      <text x="82" y="292" font-weight="800">AI Security</text>
-      <text x="422" y="292">Python · LLMs · Ollama · Prompt Security</text>
-      <text x="792" y="292">Honeypot, LLM auditing, grounded triage</text>
-
-      <text x="82" y="366" font-weight="800">Network / Threat Defense</text>
-      <text x="422" y="366">Python · Scapy · Suricata · scikit-learn</text>
-      <text x="792" y="366">Flow detection, SOC mapping, alerting</text>
-
-      <text x="82" y="440" font-weight="800">DevOps / Cloud</text>
-      <text x="422" y="440">Docker · Linux · GitHub Actions · Azure</text>
-      <text x="792" y="440">Containerized labs and CI/CD validation</text>
+    <g stroke="#334963" stroke-width="1">
+      <line x1="390" y1="178" x2="390" y2="466"/>
+      <line x1="734" y1="178" x2="734" y2="466"/>
     </g>
 
-    <g stroke="#334963" stroke-width="1">
-      <line x1="404" y1="178" x2="404" y2="466"/>
-      <line x1="774" y1="178" x2="774" y2="466"/>
+    <g fill="#eef3fb" font-size="14">
+      <text x="82" y="217" font-size="15" font-weight="800">Application Security</text>
+      <text x="410" y="211">Python · FastAPI · OWASP</text>
+      <text x="410" y="229">Docker · SQL</text>
+      <text x="752" y="211">Authorized scanner</text>
+      <text x="752" y="229">Risk scoring · Reports</text>
+
+      <text x="82" y="291" font-size="15" font-weight="800">AI Security</text>
+      <text x="410" y="285">Python · LLMs · Ollama</text>
+      <text x="410" y="303">Prompt security</text>
+      <text x="752" y="285">LLM honeypot · Auditing</text>
+      <text x="752" y="303">Grounded AI triage</text>
+
+      <text x="82" y="365" font-size="15" font-weight="800">Network / Threat</text>
+      <text x="82" y="383" font-size="15" font-weight="800">Defense</text>
+      <text x="410" y="359">Python · Scapy · Suricata</text>
+      <text x="410" y="377">scikit-learn</text>
+      <text x="752" y="359">Flow detection · SOC mapping</text>
+      <text x="752" y="377">Alerting · ATT&amp;CK</text>
+
+      <text x="82" y="439" font-size="15" font-weight="800">DevOps / Cloud</text>
+      <text x="410" y="433">Docker · Linux · GitHub Actions</text>
+      <text x="410" y="451">Azure · AWS</text>
+      <text x="752" y="433">Containerized labs</text>
+      <text x="752" y="451">CI/CD validation</text>
     </g>
   </g>
 </svg>
