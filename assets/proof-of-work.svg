@@ -1,29 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500" role="img" aria-labelledby="title desc">
   <title id="title">Proof of Work Matrix</title>
-  <desc id="desc">A properly aligned matrix of engineering domains, technology stacks, and proof signals.</desc>
+  <desc id="desc">A clean, aligned proof of work matrix.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#081326"/>
       <stop offset="1" stop-color="#050a18"/>
     </linearGradient>
-    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
-      <path d="M44 0H0V44" fill="none" stroke="#294563" stroke-opacity="0.07" stroke-width="1"/>
-    </pattern>
   </defs>
 
   <rect width="1100" height="500" rx="24" fill="url(#bg)"/>
-  <rect width="1100" height="500" rx="24" fill="url(#grid)"/>
-
-  <text x="56" y="78" fill="#f7f8ff" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="800">PROOF OF WORK MATRIX</text>
-  <line x1="56" y1="96" x2="1044" y2="96" stroke="#40546e" stroke-width="1"/>
 
   <g font-family="Arial, Helvetica, sans-serif">
+    <text x="56" y="78" fill="#f7f8ff" font-size="36" font-weight="800">PROOF OF WORK MATRIX</text>
+    <line x1="56" y1="96" x2="1044" y2="96" stroke="#40546e" stroke-width="1"/>
+
     <rect x="56" y="118" width="988" height="52" rx="10" fill="#111f35"/>
     <text x="82" y="150" fill="#cbd5e5" font-size="15" font-weight="800">Engineering Direction</text>
     <text x="410" y="150" fill="#cbd5e5" font-size="15" font-weight="800">Technology Stack</text>
     <text x="752" y="150" fill="#cbd5e5" font-size="15" font-weight="800">Proof Signal</text>
 
-    <g fill="#09182c" stroke="#263b58">
+    <g fill="#09182c" stroke="#263b58" stroke-width="1">
       <rect x="56" y="178" width="988" height="66" rx="8"/>
       <rect x="56" y="252" width="988" height="66" rx="8"/>
       <rect x="56" y="326" width="988" height="66" rx="8"/>
@@ -48,12 +44,11 @@
       <text x="752" y="285">LLM honeypot · Auditing</text>
       <text x="752" y="303">Grounded AI triage</text>
 
-      <text x="82" y="365" font-size="15" font-weight="800">Network / Threat</text>
-      <text x="82" y="383" font-size="15" font-weight="800">Defense</text>
+      <text x="82" y="359" font-size="15" font-weight="800">Network / Threat Defense</text>
       <text x="410" y="359">Python · Scapy · Suricata</text>
       <text x="410" y="377">scikit-learn</text>
       <text x="752" y="359">Flow detection · SOC mapping</text>
-      <text x="752" y="377">Alerting · ATT&amp;CK</text>
+      <text x="752" y="377">MITRE ATT&amp;CK · Alerting</text>
 
       <text x="82" y="439" font-size="15" font-weight="800">DevOps / Cloud</text>
       <text x="410" y="433">Docker · Linux · GitHub Actions</text>
