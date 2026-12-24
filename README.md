@@ -2,8 +2,6 @@
 
 <img src="assets/profile-hero.svg" alt="Aliza Malik — Application Security Engineer, Cybersecurity, Network and Systems Security" width="100%" />
 
-**[Portfolio](https://aliza-malik-soc.vercel.app) · [LinkedIn](https://linkedin.com/in/aliza-malik-cybersecurity) · [GitHub](https://github.com/alizamalik-539) · [Email](mailto:alizaghafoor10@gmail.com)**
-
 </div>
 
 ## `> whoami`
