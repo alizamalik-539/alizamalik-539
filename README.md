@@ -39,6 +39,14 @@ My focus is identifying vulnerabilities, strengthening systems, and turning secu
 
 </div>
 
+## 🛰️ System Map
+
+<div align="center">
+
+<img src="assets/system-map.svg" alt="System Architecture — Security Engineering, AI Automation, Network Detection and Web Security" width="100%" />
+
+</div>
+
 ## Tech Stack
 
 ### Security & Detection
