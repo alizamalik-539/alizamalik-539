@@ -52,15 +52,6 @@ security operations, vulnerability assessment, and security-focused AI systems.
 | Threat Detection | Flow-based ML, DGA detection, phishing analysis, forensic investigation, MITRE ATT&CK |
 | DevOps / Cloud | Docker, Docker Compose, Linux, CI/CD, AWS, Azure networking and infrastructure |
 
-## Career Timeline
-
-| Period | Role | Organization |
-|---|---|---|
-| Nov 2025 - Present | Networking & Cybersecurity Engineer | CyberZeus Software Systems |
-| Sep 2025 - Nov 2025 | Cyber Security Intern - Vulnerability Management | Rhombix Technologies |
-| Jul 2025 - Sep 2025 | Cyber Security Intern - Security Projects | Syntecxhub |
-| May 2025 - Jun 2025 | Cyber Security Intern - Network & Application Security | Arch Technologies |
-
 ## Tech Stack
 
 ### Security & Detection
@@ -83,11 +74,6 @@ security operations, vulnerability assessment, and security-focused AI systems.
 - Cybersecurity for Everyone - University of Maryland
 - Play It Safe: Manage Security Risks
 - Cybersecurity Analyst Job Simulation - Forage (Tata)
-
-## Education
-
-**BS Information Technology**  
-University of Education, Lahore
 
 ## Connect
 
