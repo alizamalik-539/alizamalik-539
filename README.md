@@ -67,7 +67,7 @@ My focus is identifying vulnerabilities, strengthening systems, and turning secu
 
 <div align="center">
 
-<img src="assets/engineering-capability.svg" alt="Aliza Malik Engineering Capability Map" width="100%" />
+<img src="assets/engineering-capability-v2.svg" alt="Aliza Malik Engineering Capability Map" width="100%" />
 
 </div>
 
