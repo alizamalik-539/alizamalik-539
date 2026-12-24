@@ -63,6 +63,14 @@ My focus is identifying vulnerabilities, strengthening systems, and turning secu
 
 </div>
 
+## 📊 Engineering Capability Map
+
+<div align="center">
+
+<img src="assets/engineering-capability.svg" alt="Aliza Malik Engineering Capability Map" width="100%" />
+
+</div>
+
 ## Certifications
 
 - Google Cybersecurity Professional Certificate

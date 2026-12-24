@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering Capability Map</title>
+  <desc id="desc">A capability map covering primary engineering stacks and applied security areas.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081326"/>
+      <stop offset="1" stop-color="#050a18"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#294563" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1100" height="620" rx="24" fill="url(#bg)"/>
+  <rect width="1100" height="620" rx="24" fill="url(#grid)"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="32" y="92" width="1036" height="496" rx="28" fill="#09182c" fill-opacity="0.82" stroke="#1d70a1" stroke-width="2"/>
+
+    <text x="68" y="145" fill="#f7f8ff" font-size="36" font-weight="900">Engineering Capability Map</text>
+    <text x="68" y="174" fill="#9fb3cb" font-size="14">Core stack map across security, application engineering, AI systems, and delivery.</text>
+
+    <rect x="68" y="198" width="474" height="350" rx="18" fill="#09182c" stroke="#263b58"/>
+    <rect x="558" y="198" width="474" height="350" rx="18" fill="#09182c" stroke="#263b58"/>
+
+    <text x="94" y="232" fill="#f7f8ff" font-size="21" font-weight="800">Primary Engineering Stack</text>
+    <text x="94" y="258" fill="#9fb3cb" font-size="12">Based on practical implementation and project usage.</text>
+
+    <g fill="#eef3fb" font-size="14" font-weight="700">
+      <text x="94" y="296">Python</text>
+      <text x="94" y="350">Docker / Containers</text>
+      <text x="94" y="404">FastAPI / Flask</text>
+      <text x="94" y="458">Linux / Bash</text>
+    </g>
+
+    <g fill="#263b58">
+      <rect x="94" y="306" width="280" height="16" rx="8"/>
+      <rect x="94" y="360" width="280" height="16" rx="8"/>
+      <rect x="94" y="414" width="280" height="16" rx="8"/>
+      <rect x="94" y="468" width="280" height="16" rx="8"/>
+    </g>
+
+    <g>
+      <rect x="94" y="306" width="238" height="16" rx="8" fill="#0878ae"/>
+      <rect x="94" y="360" width="218" height="16" rx="8" fill="#18b2d1"/>
+      <rect x="94" y="414" width="204" height="16" rx="8" fill="#4c83c4"/>
+      <rect x="94" y="468" width="194" height="16" rx="8" fill="#41bba4"/>
+      <text x="394" y="318" fill="#91abc9" font-size="12" text-anchor="end">STRONG</text>
+      <text x="394" y="372" fill="#91abc9" font-size="12" text-anchor="end">STRONG</text>
+      <text x="394" y="426" fill="#91abc9" font-size="12" text-anchor="end">STRONG</text>
+      <text x="394" y="480" fill="#91abc9" font-size="12" text-anchor="end">WORKING</text>
+    </g>
+
+    <text x="584" y="232" fill="#f7f8ff" font-size="21" font-weight="800">Applied Capability Areas</text>
+    <text x="584" y="258" fill="#9fb3cb" font-size="12">High-level profile across security and delivery.</text>
+
+    <g font-size="14" font-weight="800">
+      <rect x="584" y="286" width="206" height="78" rx="14" fill="#09182c" stroke="#1d89b9" stroke-width="1.5"/>
+      <text x="600" y="318" fill="#f7f8ff">Application Security</text>
+      <text x="600" y="340" fill="#aebdce" font-size="11">OWASP · APIs · Testing</text>
+
+      <rect x="800" y="286" width="206" height="78" rx="14" fill="#09182c" stroke="#6d63de" stroke-width="1.5"/>
+      <text x="816" y="318" fill="#f7f8ff">AI Security</text>
+      <text x="816" y="340" fill="#aebdce" font-size="11">LLM · RAG · Risk scoring</text>
+
+      <rect x="584" y="376" width="206" height="78" rx="14" fill="#09182c" stroke="#c94b52" stroke-width="1.5"/>
+      <text x="600" y="408" fill="#f7f8ff">Cybersecurity</text>
+      <text x="600" y="430" fill="#aebdce" font-size="11">VAPT · SOC · Threat detection</text>
+
+      <rect x="800" y="376" width="206" height="78" rx="14" fill="#09182c" stroke="#e09130" stroke-width="1.5"/>
+      <text x="816" y="408" fill="#f7f8ff">Cloud / DevOps</text>
+      <text x="816" y="430" fill="#aebdce" font-size="11">Docker · CI/CD · Azure</text>
+    </g>
+
+    <circle cx="68" y="574" r="6" fill="#20b9c9"/>
+    <circle cx="1000" y="574" r="6" fill="#24cce4"/>
+  </g>
+</svg>
