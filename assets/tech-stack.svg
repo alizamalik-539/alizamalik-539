@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="720" viewBox="0 0 1100 720" role="img" aria-labelledby="title desc">
+  <title id="title">Aliza Malik Tech Stack</title>
+  <desc id="desc">Languages, frameworks, security tools, systems, cloud, DevOps, and AI technologies used in Aliza Malik's cybersecurity projects.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081326"/>
+      <stop offset="1" stop-color="#050a18"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#294563" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1100" height="720" rx="24" fill="url(#bg)"/>
+  <rect width="1100" height="720" rx="24" fill="url(#grid)"/>
+
+  <text x="56" y="78" fill="#f7f8ff" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="800">TECH STACK</text>
+  <line x1="56" y1="96" x2="1044" y2="96" stroke="#40546e" stroke-width="1"/>
+
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="550" y="142" fill="#c8d3e4" font-size="20" font-weight="700">Languages</text>
+    <g fill="#f7f8ff" font-size="15" font-weight="800">
+      <rect x="142" y="166" width="118" height="42" rx="6" fill="#182d46"/><text x="201" y="192">RUST</text>
+      <rect x="270" y="166" width="150" height="42" rx="6" fill="#0878ae"/><text x="345" y="192">PYTHON</text>
+      <rect x="430" y="166" width="112" height="42" rx="6" fill="#3a4f69"/><text x="486" y="192">SQL</text>
+      <rect x="552" y="166" width="130" height="42" rx="6" fill="#00a3cf"/><text x="617" y="192">GO</text>
+      <rect x="692" y="166" width="150" height="42" rx="6" fill="#a94422"/><text x="767" y="192">BASH</text>
+      <rect x="852" y="166" width="105" height="42" rx="6" fill="#2668b1"/><text x="904" y="192">HTML</text>
+    </g>
+
+    <text x="550" y="260" fill="#c8d3e4" font-size="20" font-weight="700">Frameworks / Runtime</text>
+    <g fill="#f7f8ff" font-size="15" font-weight="800">
+      <rect x="250" y="284" width="145" height="42" rx="6" fill="#1f69ac"/><text x="322" y="310">FLASK</text>
+      <rect x="405" y="284" width="150" height="42" rx="6" fill="#12384d"/><text x="480" y="310">FASTAPI</text>
+      <rect x="565" y="284" width="145" height="42" rx="6" fill="#2f8e46"/><text x="637" y="310">NODE.JS</text>
+      <rect x="720" y="284" width="130" height="42" rx="6" fill="#5e3d99"/><text x="785" y="310">REACT</text>
+    </g>
+
+    <text x="550" y="378" fill="#c8d3e4" font-size="20" font-weight="700">Backend / Systems</text>
+    <g fill="#f7f8ff" font-size="15" font-weight="800">
+      <rect x="112" y="402" width="170" height="42" rx="6" fill="#24384f"/><text x="197" y="428">REST / GRPC</text>
+      <rect x="292" y="402" width="180" height="42" rx="6" fill="#0878ae"/><text x="382" y="428">ASYNC RUST</text>
+      <rect x="482" y="402" width="190" height="42" rx="6" fill="#28784d"/><text x="577" y="428">SQLITE / SQL</text>
+      <rect x="682" y="402" width="306" height="42" rx="6" fill="#24384f"/><text x="835" y="428">DISTRIBUTED SYSTEMS</text>
+    </g>
+
+    <text x="550" y="496" fill="#c8d3e4" font-size="20" font-weight="700">DevOps / Cloud</text>
+    <g fill="#f7f8ff" font-size="15" font-weight="800">
+      <rect x="70" y="520" width="155" height="42" rx="6" fill="#d9a80e"/><text x="147" y="546">LINUX</text>
+      <rect x="235" y="520" width="160" height="42" rx="6" fill="#0878ae"/><text x="315" y="546">DOCKER</text>
+      <rect x="405" y="520" width="180" height="42" rx="6" fill="#176cad"/><text x="495" y="546">GITHUB ACTIONS</text>
+      <rect x="595" y="520" width="150" height="42" rx="6" fill="#e04b35"/><text x="670" y="546">AZURE</text>
+      <rect x="755" y="520" width="130" height="42" rx="6" fill="#bd5a32"/><text x="820" y="546">AWS</text>
+      <rect x="895" y="520" width="135" height="42" rx="6" fill="#4f5e70"/><text x="962" y="546">NGINX</text>
+    </g>
+
+    <text x="550" y="614" fill="#c8d3e4" font-size="20" font-weight="700">Security / AI / Systems</text>
+    <g fill="#f7f8ff" font-size="14" font-weight="800">
+      <rect x="82" y="638" width="150" height="42" rx="6" fill="#b93636"/><text x="157" y="664">CYBERSECURITY</text>
+      <rect x="242" y="638" width="112" height="42" rx="6" fill="#b93636"/><text x="298" y="664">VAPT</text>
+      <rect x="364" y="638" width="150" height="42" rx="6" fill="#8c3476"/><text x="439" y="664">SURICATA</text>
+      <rect x="524" y="638" width="112" height="42" rx="6" fill="#176cad"/><text x="580" y="664">NMAP</text>
+      <rect x="646" y="638" width="150" height="42" rx="6" fill="#292f3d"/><text x="721" y="664">OLLAMA</text>
+      <rect x="806" y="638" width="212" height="42" rx="6" fill="#7052d8"/><text x="912" y="664">LLM SECURITY</text>
+    </g>
+  </g>
+</svg>

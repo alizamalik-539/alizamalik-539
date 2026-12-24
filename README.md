@@ -47,19 +47,13 @@ My focus is identifying vulnerabilities, strengthening systems, and turning secu
 
 </div>
 
-## Tech Stack
+## 🛠️ Tech Stack
 
-### Security & Detection
+<div align="center">
 
-`Nmap` · `Wireshark` · `Suricata` · `Scapy` · `Nuclei` · `WPScan` · `MITRE ATT&CK` · `VAPT` · `OWASP`
+<img src="assets/tech-stack.svg" alt="Aliza Malik Tech Stack — Languages, frameworks, security tools, cloud, and AI systems" width="100%" />
 
-### Languages & Systems
-
-`Python` · `Rust` · `Go` · `SQL` · `Bash` · `PowerShell` · `Linux` · `Windows Server` · `macOS`
-
-### Platforms & Tools
-
-`Docker` · `Nginx` · `VMware` · `Git` · `GitHub` · `GitHub Actions` · `AWS` · `Azure` · `ClickUp` · `Slack`
+</div>
 
 ## Certifications
 
