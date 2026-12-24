@@ -75,7 +75,7 @@ My focus is identifying vulnerabilities, strengthening systems, and turning secu
 
 <div align="center">
 
-<img src="assets/live-engineering-signal.svg" alt="Live Engineering Signal for Aliza Malik" width="100%" />
+<img src="assets/live-engineering-signal-v2.svg" alt="Aliza Malik Live Engineering Signal" width="100%" />
 
 </div>
 
